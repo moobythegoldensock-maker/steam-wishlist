@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T12:18:49Z",
+  "updated_at": "2026-12-17T12:28:41Z",
   "steam_id": "76561198025751792",
   "game_count": 31,
   "games": [
@@ -314,8 +314,8 @@
       "price": {
         "currency": "USD",
         "country": "US",
-        "final_minor_units": 1428,
-        "formatted": "$14.28"
+        "final_minor_units": 1999,
+        "formatted": "$19.99"
       }
     },
     {
