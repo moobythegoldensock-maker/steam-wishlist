@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T12:02:18Z",
+  "updated_at": "2026-12-25T12:13:14Z",
   "steam_id": "76561198025751792",
-  "game_count": 31,
+  "game_count": 30,
   "games": [
     {
       "appid": 620,
@@ -343,22 +343,6 @@
         "purchasable": true
       },
       "date_added": "2026-11-16T00:52:21Z",
-      "price": {
-        "currency": "USD",
-        "country": "US",
-        "final_minor_units": 2399,
-        "formatted": "$23.99"
-      }
-    },
-    {
-      "appid": 2661300,
-      "title": "Grounded 2",
-      "url": "https://store.steampowered.com/app/2661300/",
-      "availability": {
-        "coming_soon": false,
-        "purchasable": true
-      },
-      "date_added": "2026-11-16T01:26:30Z",
       "price": {
         "currency": "USD",
         "country": "US",
